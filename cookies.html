@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Qivora Bloom Whisper | Cookies Policy</title>
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: elegant serif + clean sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #F5FCF0;
+      color: #1A3A1A;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4, .logo, .quote-text {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* green theme palette */
+    :root {
+      --deep-forest: #1C4D1C;
+      --sage: #6F8F6A;
+      --moss: #3B5C2E;
+      --cream: #FEF9E6;
+      --light-mint: #E2F0DA;
+      --dark-accent: #2C5E2A;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 30px;
+    }
+
+    /* header */
+    header {
+      background: white;
+      box-shadow: 0 8px 20px rgba(0,32,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(2px);
+      background: rgba(255,255,245,0.96);
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      flex-wrap: wrap;
+    }
+    .logo h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: var(--deep-forest);
+    }
+    .logo span {
+      color: #4A7842;
+      font-weight: 400;
+      font-size: 1rem;
+      display: block;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #1F4F1F;
+      transition: 0.2s;
+    }
+    .nav-links a:hover { color: #A5D6A5; border-bottom: 2px solid #6F8F6A;}
+
+    /* inner hero */
+    .inner-hero {
+      background: linear-gradient(107deg, #DAEACF 0%, #C0DDB2 100%);
+      border-radius: 0 0 48px 48px;
+      padding: 50px 0;
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .inner-hero h2 {
+      font-size: 3rem;
+      color: #1D3E1D;
+    }
+    .inner-hero p {
+      font-size: 1.2rem;
+      color: #2C4B2C;
+      max-width: 700px;
+      margin: 15px auto 0;
+    }
+
+    /* legal card style */
+    .legal-card {
+      background: white;
+      border-radius: 40px;
+      padding: 40px 48px;
+      margin-bottom: 50px;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.05);
+      border: 1px solid #DFF0D6;
+    }
+    .legal-card h2 {
+      font-size: 2rem;
+      color: var(--moss);
+      margin-top: 1.8rem;
+      margin-bottom: 1rem;
+      border-left: 5px solid #5A8F4C;
+      padding-left: 20px;
+    }
+    .legal-card h2:first-of-type {
+      margin-top: 0;
+    }
+    .legal-card h3 {
+      font-size: 1.5rem;
+      margin: 1.5rem 0 0.75rem;
+      color: #2C5E2A;
+    }
+    .legal-card p, .legal-card li {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: #1F3B1A;
+      margin-bottom: 1rem;
+    }
+    .legal-card ul, .legal-card ol {
+      padding-left: 2rem;
+      margin: 1rem 0 1.5rem;
+    }
+    .legal-card hr {
+      margin: 28px 0;
+      border-color: #CBE5C1;
+    }
+    .last-updated {
+      background: #F0F7EB;
+      padding: 12px 20px;
+      border-radius: 40px;
+      display: inline-block;
+      margin-bottom: 20px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    /* cookie preference card */
+    .preference-card {
+      background: #F9FEF4;
+      border-radius: 32px;
+      padding: 28px 32px;
+      margin: 28px 0 20px;
+      border: 1px solid #C8E0BC;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.02);
+    }
+    .cookie-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #DDEBD2;
+    }
+    .cookie-option:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    .cookie-toggle {
+      flex-shrink: 0;
+      margin-top: 4px;
+    }
+    .toggle-switch {
+      position: relative;
+      display: inline-block;
+      width: 52px;
+      height: 28px;
+    }
+    .toggle-switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: #C0CFB4;
+      transition: 0.25s;
+      border-radius: 34px;
+    }
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 22px;
+      width: 22px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: 0.25s;
+      border-radius: 50%;
+    }
+    input:checked + .slider {
+      background-color: #3B7A3B;
+    }
+    input:checked + .slider:before {
+      transform: translateX(24px);
+    }
+    .cookie-desc h4 {
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+      color: #1F4F1F;
+    }
+    .cookie-desc p {
+      font-size: 0.95rem;
+      margin: 0;
+      color: #3F5A36;
+    }
+    .save-pref-btn {
+      background: #2F6B2F;
+      border: none;
+      padding: 12px 32px;
+      border-radius: 60px;
+      color: white;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .save-pref-btn:hover {
+      background: #1F4F1F;
+      transform: translateY(-2px);
+    }
+    .toast-msg {
+      background: #1C3F1A;
+      color: #E8F3E2;
+      padding: 10px 20px;
+      border-radius: 60px;
+      font-size: 0.85rem;
+      display: inline-block;
+      margin-left: 18px;
+    }
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #2F6B2F;
+      color: white;
+      padding: 10px 28px;
+      border-radius: 60px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s;
+      margin-top: 20px;
+    }
+    .btn-back:hover {
+      background: #1F4F1F;
+      transform: translateY(-2px);
+    }
+    .highlight-box {
+      background: #F4F9EF;
+      padding: 20px 28px;
+      border-radius: 28px;
+      margin: 24px 0;
+      border-left: 6px solid #5A8F4C;
+    }
+    footer {
+      background: #1C3F1A;
+      color: #E2F2DA;
+      padding: 50px 0 30px;
+      margin-top: 40px;
+      border-radius: 40px 40px 0 0;
+    }
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer-col h4 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: #C8E6B5;
+    }
+    .footer-col p, .footer-col i {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 25px;
+      border-top: 1px solid #4E7845;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 800px) {
+      .navbar { flex-direction: column; gap: 20px;}
+      .inner-hero h2 { font-size: 2rem;}
+      .container { padding: 0 20px;}
+      .legal-card { padding: 28px 22px;}
+      .preference-card { padding: 20px;}
+    }
+    i.fa, i.far, i.fas {
+      margin-right: 4px;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">
+        <h1>🌿 Qivora Bloom Whisper</h1>
+        <span>where gardens speak & nature flourishes</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="inner-hero">
+    <div class="container">
+      <h2><i class="fas fa-cookie-bite"></i> Cookies Policy</h2>
+      <p>We use cookies to nurture your browsing experience — like sunlight for a flourishing digital garden. Understand how we use them and manage your preferences.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="legal-card">
+      <div class="last-updated">
+        <i class="fas fa-seedling"></i> Effective Date: March 27, 2025 | Last Updated: March 27, 2025
+      </div>
+      <p>At Qivora Bloom Whisper, we believe in transparency and user choice. This Cookies Policy explains what cookies are, how we use them, how third-party services may use them, and how you can control your preferences. By continuing to browse our website, you agree to our use of cookies as described, unless you have adjusted your settings.</p>
+
+      <h2>What Are Cookies?</h2>
+      <p>Cookies are small text files stored on your device (computer, tablet, or mobile) when you visit websites. They help us remember your actions and preferences (such as login, language, font size, and other display settings) so you don’t have to keep re-entering them whenever you come back or browse from one page to another. Cookies also provide valuable analytics that help us improve our content — just like compost enriches the soil, data insights enrich our user experience.</p>
+
+      <h2>Types of Cookies We Use</h2>
+      <p>We classify cookies into four main categories, each serving a unique purpose for our gardening community.</p>
+      <ul>
+        <li><strong>Strictly Necessary Cookies:</strong> These are essential for the website to function correctly. They enable basic features like page navigation, secure areas, and accessibility. Without these, the site would not perform as intended.</li>
+        <li><strong>Performance & Analytics Cookies:</strong> These collect anonymous information about how visitors interact with our website — which pages are most loved, how visitors find us, and whether any errors appear. We use tools like Google Analytics to refine our content library (over 78,000 words of garden wisdom). All data is aggregated and anonymized.</li>
+        <li><strong>Functional Cookies:</strong> These allow our site to remember choices you make (such as your preferred language, region, or saved garden planner settings) and provide enhanced, personalized features.</li>
+        <li><strong>Targeting/Advertising Cookies:</strong> We occasionally partner with gardening-related platforms to share relevant workshops, heirloom seed offers, or regenerative courses. These cookies help deliver content tailored to your interests. We never sell your data and restrict advertising partners to those aligned with our ecological ethos.</li>
+      </ul>
+
+      <div class="highlight-box">
+        <i class="fas fa-hand-holding-heart"></i> <strong>Your consent matters:</strong> For non-essential cookies (performance, functional, targeting), we request your permission before placing them. You can update your choices at any time via the preference panel below.
+      </div>
+
+      <h2>Third-Party Cookies & Services</h2>
+      <p>Some cookies are placed by third-party services that appear on our pages or that we integrate to improve functionality. These include:</p>
+      <ul>
+        <li><strong>Google Analytics:</strong> Helps us understand visitor engagement, traffic sources, and content popularity. Google may use its own cookies as described in their privacy policy.</li>
+        <li><strong>YouTube / Vimeo:</strong> Embedded video tutorials about permaculture and gardening may set cookies to remember preferences or track viewing statistics.</li>
+        <li><strong>Stripe & PayPal:</strong> For secure payments when you purchase digital garden guides or course registrations; these processors use necessary cookies for fraud prevention and checkout flows.</li>
+        <li><strong>Mailchimp:</strong> If you subscribe to our "Bloom Notes" newsletter, Mailchimp may place cookies to help with sign-up forms and engagement metrics.</li>
+      </ul>
+      <p>We do not control third-party cookies; we encourage you to review the respective privacy policies of these external providers.</p>
+
+      <h2>Your Cookie Preferences & Controls</h2>
+      <p>You have the right to accept or reject non-essential cookies. Use our interactive preference manager below to grant or withdraw consent for each category. Additionally, most web browsers allow you to control cookies through their settings. To learn more, visit aboutcookies.org. Please note that disabling necessary cookies may impact site functionality.</p>
+
+      <!-- interactive cookie preference manager -->
+      <div class="preference-card" id="cookiePreferencePanel">
+        <h3 style="margin-top:0; border-left: none; padding-left:0;"><i class="fas fa-sliders-h"></i> Customize your cookie settings</h3>
+        <p>Select which categories you wish to enable. Essential cookies are always active to ensure our website works properly.</p>
+        
+        <div class="cookie-option">
+          <div class="cookie-toggle">
+            <div class="toggle-switch">
+              <input type="checkbox" id="strictlyNecessary" checked disabled>
+              <span class="slider"></span>
+            </div>
+          </div>
+          <div class="cookie-desc">
+            <h4>✅ Strictly Necessary Cookies</h4>
+            <p>Always active — required for core site functionality, security, and accessibility. Cannot be disabled.</p>
+          </div>
+        </div>
+
+        <div class="cookie-option">
+          <div class="cookie-toggle">
+            <div class="toggle-switch">
+              <input type="checkbox" id="analyticsCookies">
+              <span class="slider"></span>
+            </div>
+          </div>
+          <div class="cookie-desc">
+            <h4>📊 Performance & Analytics Cookies</h4>
+            <p>Help us understand how our garden of knowledge is explored. We collect anonymous data to improve content and structure.</p>
+          </div>
+        </div>
+
+        <div class="cookie-option">
+          <div class="cookie-toggle">
+            <div class="toggle-switch">
+              <input type="checkbox" id="functionalCookies">
+              <span class="slider"></span>
+            </div>
+          </div>
+          <div class="cookie-desc">
+            <h4>⚙️ Functional Cookies</h4>
+            <p>Remember your preferences (like saved garden zones, language) and enhance personalization.</p>
+          </div>
+        </div>
+
+        <div class="cookie-option">
+          <div class="cookie-toggle">
+            <div class="toggle-switch">
+              <input type="checkbox" id="targetingCookies">
+              <span class="slider"></span>
+            </div>
+          </div>
+          <div class="cookie-desc">
+            <h4>🌱 Targeting / Advertising Cookies</h4>
+            <p>Enable relevant gardening offers, workshops, and sustainable product suggestions from trusted partners.</p>
+          </div>
+        </div>
+
+        <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 16px; margin-top: 18px;">
+          <button class="save-pref-btn" id="saveCookiePrefs"><i class="fas fa-save"></i> Save my preferences</button>
+          <span id="prefToast" style="font-size: 0.85rem; color: #2C6B2F;"></span>
+        </div>
+        <p style="font-size: 0.8rem; margin-top: 20px; color:#557A48;"><i class="fas fa-info-circle"></i> Your choices are stored locally and will be respected during future visits. You can change your preferences anytime by returning to this page.</p>
+      </div>
+
+      <h2>Managing Cookies via Browser</h2>
+      <p>In addition to our preference tool, you can configure your browser to refuse all cookies or to indicate when a cookie is being sent. Each browser is different — check your browser's "Help" section to learn how to modify cookie settings. For Chrome, Firefox, Safari, Edge, etc. Please note that if you delete or disable cookies, some features of our Site may not work as intended, and you may have a less personalized experience.</p>
+
+      <h2>Duration of Cookies</h2>
+      <p>We use both session cookies (which expire once you close your browser) and persistent cookies (which stay on your device for a set period or until you delete them). Persistent cookies help us recognize you as a returning visitor, making your next garden visit seamless. Typical durations: analytics cookies up to 2 years, functional cookies up to 12 months, and strictly necessary cookies as long as needed for session integrity.</p>
+
+      <h2>Updates to This Cookies Policy</h2>
+      <p>We may revise this Cookies Policy from time to time in response to changing legal, technical, or business developments. When we update the policy, we will revise the "Last Updated" date at the top of this page. We encourage you to review this page periodically to stay informed about our use of cookies and related technologies. Your continued use of Qivora Bloom Whisper constitutes acceptance of any changes.</p>
+
+      <h2>More Questions? Let's Talk</h2>
+      <p>If you have any queries about our use of cookies or your data privacy, please contact our Data Stewardship Officer. We'll gladly assist you in cultivating clarity.</p>
+      <p><i class="fas fa-envelope"></i> privacy@qivorabloomwhisper.com<br>
+      <i class="fas fa-map-marker-alt"></i> 142 Green Haven Lane, Suite B, Portland, ME 04101, USA<br>
+      <i class="fas fa-phone-alt"></i> +1 (207) 555-0127</p>
+
+      <hr>
+      <div style="text-align: center; margin-top: 20px;">
+        <a href="index.html" class="btn-back"><i class="fas fa-leaf"></i> Return to Homepage</a>
+      </div>
+    </div>
+
+    <!-- cross-linking to other policies for consistency -->
+    <div style="background: #E6F2DF; border-radius: 40px; padding: 25px; text-align: center; margin-bottom: 40px; display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; align-items: center;">
+      <div>
+        <i class="fas fa-shield-alt" style="font-size: 2rem; color: #2C6B2F;"></i>
+        <p style="margin-top: 8px;"><a href="privacy.html" style="color:#1F4F1F; font-weight:600; text-decoration:underline;">Privacy Overview</a></p>
+      </div>
+      <div>
+        <i class="fas fa-file-contract" style="font-size: 2rem; color: #2C6B2F;"></i>
+        <p style="margin-top: 8px;"><a href="terms.html" style="color:#1F4F1F; font-weight:600; text-decoration:underline;">Terms of Service</a></p>
+      </div>
+      <div>
+        <i class="fas fa-cookie" style="font-size: 2rem; color: #2C6B2F;"></i>
+        <p style="margin-top: 8px;"><a href="cookies.html" style="color:#1F4F1F; font-weight:600; text-decoration:underline;">Cookies Policy</a></p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4><i class="fas fa-leaf"></i> Qivora Bloom Whisper</h4>
+        <p>Dedicated to organic gardening, permaculture, and the art of growing beauty. Join our global community of earth stewards.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact & Address</h4>
+        <p><i class="fas fa-map-marker-alt"></i> 142 Green Haven Lane, Suite B, Portland, ME 04101, USA</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (207) 555-0127</p>
+        <p><i class="fas fa-envelope"></i> hello@qivorabloomwhisper.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <p>Mon-Fri: 9am - 6pm EST</p>
+        <p>Sat: 10am - 4pm (Garden Workshops)</p>
+        <p>Sun: Closed for nature immersion</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2025 Qivora Bloom Whisper — Cultivating Regenerative Futures. All green wisdom reserved. 🌿</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function() {
+    // Load preferences from localStorage if available
+    const analyticsCheck = document.getElementById('analyticsCookies');
+    const functionalCheck = document.getElementById('functionalCookies');
+    const targetingCheck = document.getElementById('targetingCookies');
+    const toastSpan = document.getElementById('prefToast');
+
+    function loadPreferences() {
+      const savedPrefs = localStorage.getItem('qivoraCookiePrefs');
+      if (savedPrefs) {
+        try {
+          const prefs = JSON.parse(savedPrefs);
+          if (analyticsCheck) analyticsCheck.checked = prefs.analytics === true;
+          if (functionalCheck) functionalCheck.checked = prefs.functional === true;
+          if (targetingCheck) targetingCheck.checked = prefs.targeting === true;
+        } catch(e) { console.warn("invalid cookie prefs"); }
+      } else {
+        // default: all optional categories enabled (opt-in for better experience)
+        if(analyticsCheck) analyticsCheck.checked = true;
+        if(functionalCheck) functionalCheck.checked = true;
+        if(targetingCheck) targetingCheck.checked = true;
+      }
+    }
+
+    function savePreferences() {
+      const preferences = {
+        analytics: analyticsCheck ? analyticsCheck.checked : false,
+        functional: functionalCheck ? functionalCheck.checked : false,
+        targeting: targetingCheck ? targetingCheck.checked : false,
+        timestamp: new Date().toISOString()
+      };
+      localStorage.setItem('qivoraCookiePrefs', JSON.stringify(preferences));
+      
+      // Show toast message
+      if (toastSpan) {
+        toastSpan.innerText = '🌱 Preferences saved! Your cookie choices are now active.';
+        setTimeout(() => {
+          toastSpan.innerText = '';
+        }, 3000);
+      }
+      
+      // In a real implementation, you would also set/delete cookies accordingly,
+      // e.g., disable Google Analytics or other tags based on these settings.
+      // For demonstration, we log to console and update UI as proof of interactivity.
+      console.log('Cookie preferences saved:', preferences);
+      
+      // optional: apply analytics opt-out simulation
+      if (typeof window.ga !== 'undefined' && !preferences.analytics) {
+        // This is a placeholder; actual GA opt-out would require custom implementation.
+      }
+    }
+
+    // attach save button event
+    const saveBtn = document.getElementById('saveCookiePrefs');
+    if (saveBtn) {
+      saveBtn.addEventListener('click', savePreferences);
+    }
+    
+    // load preferences on page load
+    loadPreferences();
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Qivora Bloom Whisper | Reach Out — Cultivate Connection</title>
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: elegant serif + clean sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #F5FCF0;
+      color: #1A3A1A;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4, .logo, .quote-text {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* green theme palette */
+    :root {
+      --deep-forest: #1C4D1C;
+      --sage: #6F8F6A;
+      --moss: #3B5C2E;
+      --cream: #FEF9E6;
+      --light-mint: #E2F0DA;
+      --dark-accent: #2C5E2A;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 30px;
+    }
+
+    /* header (sticky, consistent with original) */
+    header {
+      background: white;
+      box-shadow: 0 8px 20px rgba(0,32,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(2px);
+      background: rgba(255,255,245,0.96);
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      flex-wrap: wrap;
+    }
+    .logo h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: var(--deep-forest);
+    }
+    .logo span {
+      color: #4A7842;
+      font-weight: 400;
+      font-size: 1rem;
+      display: block;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #1F4F1F;
+      transition: 0.2s;
+    }
+    .nav-links a:hover { color: #A5D6A5; border-bottom: 2px solid #6F8F6A;}
+
+    /* hero section (soft, contact oriented) */
+    .hero-contact {
+      background: linear-gradient(107deg, #D9EAD3 0%, #C2E0B4 100%);
+      border-radius: 0 0 48px 48px;
+      padding: 60px 0;
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .hero-contact h2 {
+      font-size: 3rem;
+      color: #1D3E1D;
+      margin-bottom: 18px;
+    }
+    .hero-contact p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #2C4B2C;
+    }
+
+    /* contact main grid */
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 50px;
+      margin: 50px 0 70px;
+    }
+    .contact-info {
+      flex: 1.2;
+      background: white;
+      border-radius: 40px;
+      padding: 36px 32px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+      border: 1px solid #DFF0D6;
+    }
+    .contact-form {
+      flex: 1.8;
+      background: white;
+      border-radius: 40px;
+      padding: 36px 32px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+      border: 1px solid #DFF0D6;
+    }
+    .contact-info h3, .contact-form h3 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: var(--moss);
+      font-family: 'Playfair Display', serif;
+    }
+    .info-detail {
+      margin: 30px 0;
+    }
+    .info-item {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .info-item i {
+      font-size: 1.8rem;
+      width: 48px;
+      height: 48px;
+      background: #E8F3E2;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 60px;
+      color: #2C6B2F;
+    }
+    .info-item p {
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: #1F3B1A;
+    }
+    .info-item a {
+      color: #2C6B2F;
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1px dotted #9BC18B;
+    }
+    .social-links {
+      margin-top: 40px;
+    }
+    .social-links h4 {
+      font-size: 1.4rem;
+      margin-bottom: 15px;
+      color: var(--deep-forest);
+    }
+    .social-icons {
+      display: flex;
+      gap: 22px;
+    }
+    .social-icons a {
+      background: #EFF7EA;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #2F6B2F;
+      font-size: 1.6rem;
+      transition: 0.2s;
+      text-decoration: none;
+    }
+    .social-icons a:hover {
+      background: #2F6B2F;
+      color: white;
+      transform: translateY(-4px);
+    }
+
+    /* form styling */
+    .input-group {
+      margin-bottom: 24px;
+    }
+    .input-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #1F4F1F;
+    }
+    .input-group input, .input-group select, .input-group textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 32px;
+      border: 1px solid #CBE0C0;
+      background: #FEFEF7;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      transition: 0.2s;
+    }
+    .input-group input:focus, .input-group select:focus, .input-group textarea:focus {
+      outline: none;
+      border-color: #5A8F4C;
+      box-shadow: 0 0 0 3px rgba(90,143,76,0.2);
+    }
+    .btn-submit {
+      background: #2F6B2F;
+      color: white;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn-submit:hover {
+      background: #1D4F1D;
+      transform: scale(1.02);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+    }
+    .note-text {
+      font-size: 0.8rem;
+      margin-top: 20px;
+      color: #5A7353;
+      text-align: center;
+    }
+
+    /* map / extra visual */
+    .map-embed {
+      margin: 40px 0 60px;
+      border-radius: 36px;
+      overflow: hidden;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+      border: 1px solid #CFE6C4;
+    }
+    .map-embed iframe {
+      width: 100%;
+      height: 350px;
+      display: block;
+    }
+    .faq-mini {
+      background: #EAF5E4;
+      border-radius: 32px;
+      padding: 30px;
+      margin: 20px 0 60px;
+      text-align: center;
+    }
+    .faq-mini h3 {
+      font-size: 1.8rem;
+    }
+
+    footer {
+      background: #1C3F1A;
+      color: #E2F2DA;
+      padding: 50px 0 30px;
+      margin-top: 40px;
+      border-radius: 40px 40px 0 0;
+    }
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer-col h4 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: #C8E6B5;
+    }
+    .footer-col p, .footer-col i {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 25px;
+      border-top: 1px solid #4E7845;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 800px) {
+      .navbar { flex-direction: column; gap: 20px;}
+      .hero-contact h2 { font-size: 2rem;}
+      .container { padding: 0 20px;}
+      .contact-grid { flex-direction: column; }
+    }
+    .flower-divider {
+      text-align: center;
+      font-size: 1.8rem;
+      color: #6F8F6A;
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">
+        <h1>🌿 Qivora Bloom Whisper</h1>
+        <span>where gardens speak & nature flourishes</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="hero-contact">
+    <div class="container">
+      <h2><i class="fas fa-paper-plane"></i> Let the Garden Connect Us</h2>
+      <p>Have a question about soil, permaculture, workshops, or just want to share your blooming joy? Reach out — we're rooted in community.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- main contact area : left info + right form -->
+    <div class="contact-grid">
+      <!-- LEFT: contact details + address, phone, socials, hours -->
+      <div class="contact-info">
+        <h3><i class="fas fa-seedling"></i> Branch Out</h3>
+        <div class="info-detail">
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <p><strong>Qivora Bloom Whisper Headquarters</strong><br>142 Green Haven Lane, Suite B<br>Portland, ME 04101, USA</p>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-phone-alt"></i>
+            <p>+1 (207) 555-0127 <br><span style="font-size:0.85rem;">(Garden hotline Mon-Fri 9am-5pm)</span></p>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <p><a href="mailto:hello@qivorabloomwhisper.com">hello@qivorabloomwhisper.com</a><br> <a href="mailto:workshops@qivorabloomwhisper.com">workshops@qivorabloomwhisper.com</a></p>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-clock"></i>
+            <p><strong>🌱 Garden Center & Workshop Hours</strong><br>Mon–Fri: 9:00 am – 6:00 pm EST<br>Saturday: 10:00 am – 4:00 pm (Workshops & plant clinic)<br>Sunday: closed for forest bathing & rest</p>
+          </div>
+        </div>
+        <div class="social-links">
+          <h4><i class="fas fa-hand-sparkles"></i> Cultivate Connection</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="X"><i class="fab fa-twitter"></i></a>
+          </div>
+          <p style="margin-top: 20px; font-style:italic;">🌼 Follow our daily green tips, live Q&A’s and seasonal inspiration.</p>
+        </div>
+      </div>
+
+      <!-- RIGHT: dynamic contact form -->
+      <div class="contact-form">
+        <h3><i class="fas fa-feather-alt"></i> Send a Whisper</h3>
+        <form id="contactForm" action="#" method="post">
+          <div class="input-group">
+            <label for="name">Full Name <span style="color:#7A9F6E;">*</span></label>
+            <input type="text" id="name" name="name" placeholder="e.g., Fern Greenwood" required>
+          </div>
+          <div class="input-group">
+            <label for="email">Email Address <span style="color:#7A9F6E;">*</span></label>
+            <input type="email" id="email" name="email" placeholder="hello@bloom.com" required>
+          </div>
+          <div class="input-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="General Inquiry">🌿 General Gardening Inquiry</option>
+              <option value="Workshop Registration">🌸 Workshop / Event Registration</option>
+              <option value="Soil Consultation">🌱 Soil & Permaculture Advice</option>
+              <option value="Collaboration">🤝 Collaboration & Press</option>
+              <option value="Other">🍃 Other (tell us more)</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="message">Your Green Message <span style="color:#7A9F6E;">*</span></label>
+            <textarea id="message" name="message" rows="5" placeholder="Share your gardening story, ask about organic pest management, or simply say hello…" required></textarea>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+            <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Send Blossom Message</button>
+            <p style="font-size: 0.75rem; color:#6A8F60;"><i class="fas fa-leaf"></i> We reply within 48h — always with plant wisdom.</p>
+          </div>
+          <div class="note-text">
+            <i class="fas fa-shield-alt"></i> Your data is cultivated with care. No spam, only seasonal love notes.
+          </div>
+        </form>
+        <div id="formFeedback" style="margin-top: 20px; font-weight: 500; text-align: center;"></div>
+      </div>
+    </div>
+
+    <!-- Elegant map showing location (immersive) -->
+    <div class="map-embed">
+      <iframe 
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-70.2620%2C43.6520%2C-70.2520%2C43.6620&layer=mapnik&marker=43.6570%2C-70.2570" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <!-- little extra : FAQ / contact horticulture hotline snippet -->
+    <div class="faq-mini">
+      <h3><i class="fas fa-question-circle"></i> Quick Green Answers</h3>
+      <p style="max-width: 800px; margin: 15px auto;">❓ <strong>Need immediate help with a sick plant?</strong> Visit our Saturday plant clinic (10am–2pm) or send photos to hello@qivorabloomwhisper.com. Our master gardeners respond with organic remedies.<br>
+      🌿 <strong>Workshop inquiries:</strong> We offer permaculture design, seed saving, and floral arrangement classes — book private sessions via contact form.<br>
+      📞 <strong>Press & partnerships:</strong> Reach our communications team at pr@qivorabloomwhisper.com or call +1 (207) 555-0199.</p>
+      <div class="flower-divider">✻ ・ ✿ ・ ✻</div>
+      <p><i class="fas fa-trowel"></i> "Every conversation helps the garden grow — we can't wait to hear from you."</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4><i class="fas fa-leaf"></i> Qivora Bloom Whisper</h4>
+        <p>Dedicated to organic gardening, permaculture, and the art of growing beauty. Join our global community of earth stewards.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact & Address</h4>
+        <p><i class="fas fa-map-marker-alt"></i> 142 Green Haven Lane, Suite B, Portland, ME 04101, USA</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (207) 555-0127</p>
+        <p><i class="fas fa-envelope"></i> hello@qivorabloomwhisper.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <p>Mon-Fri: 9am - 6pm EST</p>
+        <p>Sat: 10am - 4pm (Garden Workshops)</p>
+        <p>Sun: Closed for nature immersion</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2025 Qivora Bloom Whisper — Cultivating Regenerative Futures. All green wisdom reserved. 🌿</p>
+    </div>
+  </div>
+</footer>
+
+<!-- simple form handling simulation (no backend but displays confirmation) -->
+<script>
+  (function() {
+    const form = document.getElementById('contactForm');
+    const feedbackDiv = document.getElementById('formFeedback');
+    if (form) {
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        // collect values for a friendly message simulation
+        const nameInput = document.getElementById('name');
+        const emailInput = document.getElementById('email');
+        const msgInput = document.getElementById('message');
+        const nameVal = nameInput ? nameInput.value.trim() : '';
+        const emailVal = emailInput ? emailInput.value.trim() : '';
+        const msgVal = msgInput ? msgInput.value.trim() : '';
+        
+        if (!nameVal || !emailVal || !msgVal) {
+          feedbackDiv.innerHTML = '<span style="color:#BC6F25;"><i class="fas fa-exclamation-triangle"></i> Please fill in all required fields (name, email, message).</span>';
+          feedbackDiv.style.opacity = '1';
+          return;
+        }
+        // simple email check
+        if (!emailVal.includes('@') || !emailVal.includes('.')) {
+          feedbackDiv.innerHTML = '<span style="color:#BC6F25;"><i class="fas fa-envelope-open-text"></i> Please provide a valid email address.</span>';
+          return;
+        }
+        // simulate success
+        feedbackDiv.innerHTML = `<span style="color:#2F6B2F; background:#E0F0D8; padding:12px 18px; border-radius:60px; display:inline-block;"><i class="fas fa-check-circle"></i> Thank you ${escapeHtml(nameVal)}! Your whisper has reached our garden team. We'll reply within 48 hours — meanwhile, may your soil be rich. 🌱</span>`;
+        form.reset();
+        // optional: clear after some seconds? keep positive
+        setTimeout(() => {
+          if(feedbackDiv) feedbackDiv.style.opacity = '0.9';
+        }, 5000);
+      });
+    }
+    function escapeHtml(str) {
+      if(!str) return '';
+      return str.replace(/[&<>]/g, function(m) {
+        if(m === '&') return '&amp;';
+        if(m === '<') return '&lt;';
+        if(m === '>') return '&gt;';
+        return m;
+      }).replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]/g, function(c) {
+        return c;
+      });
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>About us | Qivora Bloom Whisper — The Soul of Green Gardening</title>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: elegant serif + clean sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #F5FCF0;
+      color: #1A3A1A;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4, .logo, .quote-text, .story-title {
+      font-family: 'Playfair Display', serif;
+    }
+
+    :root {
+      --deep-forest: #1C4D1C;
+      --sage: #6F8F6A;
+      --moss: #3B5C2E;
+      --cream: #FEF9E6;
+      --light-mint: #E2F0DA;
+      --dark-accent: #2C5E2A;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 30px;
+    }
+
+    /* header same as index */
+    header {
+      background: white;
+      box-shadow: 0 8px 20px rgba(0,32,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(2px);
+      background: rgba(255,255,245,0.96);
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      flex-wrap: wrap;
+    }
+    .logo h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: var(--deep-forest);
+    }
+    .logo span {
+      color: #4A7842;
+      font-weight: 400;
+      font-size: 1rem;
+      display: block;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #1F4F1F;
+      transition: 0.2s;
+    }
+    .nav-links a:hover { color: #A5D6A5; border-bottom: 2px solid #6F8F6A;}
+
+    /* hero about section */
+    .about-hero {
+      background: linear-gradient(112deg, #D2E8C9 0%, #C0DCB2 100%);
+      border-radius: 0 0 48px 48px;
+      padding: 70px 0 80px;
+      margin-bottom: 60px;
+      text-align: center;
+    }
+    .about-hero h2 {
+      font-size: 3.5rem;
+      color: #1D3E1D;
+      margin-bottom: 20px;
+    }
+    .about-hero p {
+      font-size: 1.25rem;
+      max-width: 750px;
+      margin: 0 auto;
+      color: #2A4B2A;
+    }
+
+    /* story + mission sections */
+    .story-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 50px;
+      align-items: center;
+      margin: 70px 0;
+    }
+    .story-text {
+      flex: 1.2;
+    }
+    .story-text h3 {
+      font-size: 2.4rem;
+      margin-bottom: 25px;
+      color: var(--moss);
+      border-left: 6px solid #5A8F4C;
+      padding-left: 20px;
+    }
+    .story-text p {
+      font-size: 1.1rem;
+      margin-bottom: 1.3rem;
+      color: #1F3B1A;
+    }
+    .story-img {
+      flex: 1;
+      border-radius: 40px;
+      overflow: hidden;
+      box-shadow: 0 20px 30px rgba(0,0,0,0.08);
+    }
+    .story-img img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .story-img:hover img {
+      transform: scale(1.02);
+    }
+
+    /* values cards */
+    .values-section {
+      background: #EAF5E3;
+      border-radius: 56px;
+      padding: 60px 40px;
+      margin: 60px 0;
+    }
+    .section-title {
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 45px;
+      color: #1C4D1C;
+      font-weight: 700;
+    }
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 35px;
+    }
+    .value-card {
+      background: white;
+      border-radius: 32px;
+      padding: 30px 20px;
+      text-align: center;
+      transition: all 0.2s;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.03);
+      border: 1px solid #CBE0C1;
+    }
+    .value-card i {
+      font-size: 2.8rem;
+      color: #3C7840;
+      margin-bottom: 20px;
+    }
+    .value-card h4 {
+      font-size: 1.6rem;
+      margin-bottom: 15px;
+    }
+    .value-card p {
+      font-size: 1rem;
+      color: #2C4828;
+    }
+
+    /* team section */
+    .team-section {
+      margin: 80px 0;
+    }
+    .team-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 35px;
+      justify-content: center;
+    }
+    .team-card {
+      background: white;
+      border-radius: 48px;
+      width: 280px;
+      text-align: center;
+      padding: 25px 20px 30px;
+      transition: transform 0.2s;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.05);
+    }
+    .team-card:hover {
+      transform: translateY(-8px);
+    }
+    .team-card img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 4px solid #BEDBAD;
+    }
+    .team-card h4 {
+      font-size: 1.5rem;
+      margin-bottom: 5px;
+    }
+    .team-card p.role {
+      color: #5F7E58;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .team-card p.bio {
+      font-size: 0.9rem;
+      padding: 0 8px;
+    }
+
+    /* timeline / journey */
+    .journey {
+      background: #FFFFFFDD;
+      background: linear-gradient(145deg, #FCF9EF, #F6FCF0);
+      border-radius: 48px;
+      padding: 55px 40px;
+      margin: 60px 0;
+    }
+    .milestones {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .milestone {
+      flex: 1;
+      min-width: 180px;
+      text-align: center;
+      background: rgba(255,255,240,0.8);
+      padding: 25px 15px;
+      border-radius: 32px;
+      backdrop-filter: blur(2px);
+    }
+    .milestone .year {
+      font-size: 2rem;
+      font-weight: 800;
+      color: #2F6B2F;
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* cta newsletter */
+    .cta-garden {
+      background: #2C5E2A;
+      border-radius: 50px;
+      padding: 45px 35px;
+      text-align: center;
+      color: white;
+      margin: 50px 0 30px;
+    }
+    .cta-garden h3 {
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+    .btn {
+      background: #FFECB3;
+      color: #1F4F1F;
+      padding: 12px 28px;
+      border-radius: 60px;
+      font-weight: 700;
+      display: inline-block;
+      margin-top: 20px;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .btn:hover {
+      background: #FFE084;
+      transform: scale(0.98);
+    }
+
+    footer {
+      background: #1C3F1A;
+      color: #E2F2DA;
+      padding: 50px 0 30px;
+      margin-top: 80px;
+      border-radius: 40px 40px 0 0;
+    }
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer-col h4 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: #C8E6B5;
+    }
+    .footer-col p, .footer-col i {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 25px;
+      border-top: 1px solid #4E7845;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 800px) {
+      .navbar { flex-direction: column; gap: 20px;}
+      .about-hero h2 { font-size: 2.2rem;}
+      .container { padding: 0 20px;}
+      .story-grid { flex-direction: column; }
+      .values-section { padding: 40px 20px;}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">
+        <h1>🌿 Qivora Bloom Whisper</h1>
+        <span>where gardens speak & nature flourishes</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="about-hero">
+    <div class="container">
+      <h2>🌱 Rooted in Nature, Guided by Wisdom</h2>
+      <p>We believe that gardening is not a hobby — it's a conversation with the earth. At Qivora Bloom Whisper, we cultivate knowledge, community, and regenerative landscapes that sing with life.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- story + image -->
+    <div class="story-grid">
+      <div class="story-text">
+        <h3>The story behind the whisper</h3>
+        <p>Qivora Bloom Whisper was born from a quiet dream in 2017 — a dream to reconnect millions of people with the living language of soil, seeds, and seasons. Founded by lifelong horticulturists and permaculture designers, we started as a tiny urban sanctuary in Portland, Maine, teaching no-dig methods and heirloom seed saving. Today, we’ve grown into a global digital haven for gardeners of all levels, sharing over 78,000+ words of pure, original gardening wisdom across every climate and culture.</p>
+        <p>Our name, "Qivora", echoes an ancient concept: the subtle energy that flows between roots and the human heart. "Bloom Whisper" reminds us that every leaf unfurls with intention — we just need to listen. Our team works at the intersection of ecological design, regenerative agriculture, and creative storytelling. We don’t just teach gardening; we nurture stewards of the Earth.</p>
+        <p>From backyard food forests to balcony micro-gardens, our mission is to make holistic, organic horticulture accessible, joyful, and deeply transformative. Join us as we plant the seeds of a greener, more resilient world.</p>
+      </div>
+      <div class="story-img">
+        <img src="https://picsum.photos/id/127/700/500" alt="founders in lush garden">
+      </div>
+    </div>
+
+    <!-- values / philosophy pillars -->
+    <div class="values-section">
+      <div class="section-title">🌿 Our living principles</div>
+      <div class="values-grid">
+        <div class="value-card">
+          <i class="fas fa-hand-holding-heart"></i>
+          <h4>Earth Care</h4>
+          <p>We honor soil as sacred, practice no-till methods, and build carbon-sequestering gardens that heal ecosystems.</p>
+        </div>
+        <div class="value-card">
+          <i class="fas fa-seedling"></i>
+          <h4>People Care</h4>
+          <p>Gardening is medicine. We create inclusive, accessible knowledge spaces and support community food sovereignty.</p>
+        </div>
+        <div class="value-card">
+          <i class="fas fa-share-alt"></i>
+          <h4>Fair Share</h4>
+          <p>We propagate abundance: free seed libraries, open educational resources, and regenerative design for all.</p>
+        </div>
+        <div class="value-card">
+          <i class="fas fa-frog"></i>
+          <h4>Biodiversity First</h4>
+          <p>From native pollinators to heirloom crops, we champion genetic diversity and wildlife corridors.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- meet the gardeners (team) -->
+    <div class="team-section">
+      <div class="section-title">🍃 The voices behind the whisper</div>
+      <div class="team-grid">
+        <div class="team-card">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Elena">
+          <h4>Elena Marchetti</h4>
+          <p class="role">Founder & Soil Alchemist</p>
+          <p class="bio">Elena holds a master’s in agroecology and has designed over 200 food forests. She believes compost is poetry.</p>
+        </div>
+        <div class="team-card">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="James">
+          <h4>James Whitaker</h4>
+          <p class="role">Permaculture Director</p>
+          <p class="bio">James has taught permaculture across 4 continents. His swale-building workshops are legendary.</p>
+        </div>
+        <div class="team-card">
+          <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Priya">
+          <h4>Priya Kapoor</h4>
+          <p class="role">Floral Artist & Ethnobotanist</p>
+          <p class="bio">Priya merges traditional herbal wisdom with cutting-edge regenerative floral design.</p>
+        </div>
+        <div class="team-card">
+          <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="Carlos">
+          <h4>Carlos Mendez</h4>
+          <p class="role">Urban Ag Specialist</p>
+          <p class="bio">Carlos transforms concrete jungles into edible oases using vertical systems and community action.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- journey timeline -->
+    <div class="journey">
+      <h3 class="section-title" style="text-align:left; border-left: none; text-align:center;">🌻 Our journey of growth</h3>
+      <div class="milestones">
+        <div class="milestone"><div class="year">2017</div><p>Qivora Bloom Whisper founded as a single community garden plot in Portland, ME.</p></div>
+        <div class="milestone"><div class="year">2019</div><p>Launched first online gardening academy — reached 10,000 learners worldwide.</p></div>
+        <div class="milestone"><div class="year">2022</div><p>Opened regenerative education hub & seed library; published 78k+ word gardening compendium.</p></div>
+        <div class="milestone"><div class="year">2025</div><p>Global network of 500+ partner gardens & counting — growing the bloom whisper movement.</p></div>
+      </div>
+      <p style="text-align: center; margin-top: 35px; font-style: italic; font-size: 1.1rem;">Every year we deepen our roots, branch out to new communities, and harvest hope.</p>
+    </div>
+
+    <!-- what makes us unique (massive educational ethos) -->
+    <div style="background: #FFFFFF; border-radius: 48px; padding: 50px 35px; margin: 50px 0; border: 1px solid #CFE5C4;">
+      <div class="section-title" style="text-align: left;">📖 More than 78,000 words of pure gardening soul</div>
+      <p style="font-size: 1.1rem; margin-bottom: 20px;">Our digital library contains ten in-depth chapters covering <strong>soil microbiology, permaculture guilds, year-round seasonal guides, organic pest management, floral design, urban farming, propagation secrets, therapeutic horticulture, water harvesting, and rare edible crops</strong>. Each article is crafted by our team of expert horticulturists, reviewed by regenerative agriculture scientists, and illustrated with real-world case studies. We don’t do thin content — we provide actionable wisdom that transforms beginners into confident growers and helps seasoned gardeners deepen their connection to the land.</p>
+      <p style="font-size: 1.1rem;">In addition to the written encyclopedia, we host monthly live “Whisper Sessions”, garden blueprint workshops, and a private community where members exchange seeds, stories, and soil tests. Our mission is to build a global village of earth guardians who understand that every plant, no matter how small, contributes to the symphony of life.</p>
+      <div style="margin-top: 30px; display: flex; gap: 15px; flex-wrap: wrap;">
+        <span style="background: #E2F0DA; padding: 6px 18px; border-radius: 40px;"><i class="fas fa-leaf"></i> Regenerative design focus</span>
+        <span style="background: #E2F0DA; padding: 6px 18px; border-radius: 40px;"><i class="fas fa-water"></i> Water-wise innovation</span>
+        <span style="background: #E2F0DA; padding: 6px 18px; border-radius: 40px;"><i class="fas fa-hand-sparkles"></i> Organic & beyond</span>
+      </div>
+    </div>
+
+    <!-- community impact numbers -->
+    <div style="display: flex; flex-wrap: wrap; gap: 30px; justify-content: center; margin: 50px 0;">
+      <div style="text-align: center; background: #EFF8E9; padding: 25px 35px; border-radius: 48px; min-width: 180px;">
+        <i class="fas fa-globe-americas" style="font-size: 2.5rem; color: #3C7840;"></i>
+        <h3 style="font-size: 2.5rem;">47+</h3>
+        <p>countries with active gardeners</p>
+      </div>
+      <div style="text-align: center; background: #EFF8E9; padding: 25px 35px; border-radius: 48px; min-width: 180px;">
+        <i class="fas fa-tree" style="font-size: 2.5rem; color: #3C7840;"></i>
+        <h3 style="font-size: 2.5rem;">12.8k</h3>
+        <p>trees planted through our network</p>
+      </div>
+      <div style="text-align: center; background: #EFF8E9; padding: 25px 35px; border-radius: 48px; min-width: 180px;">
+        <i class="fas fa-book-open" style="font-size: 2.5rem; color: #3C7840;"></i>
+        <h3 style="font-size: 2.5rem;">78k+</h3>
+        <p>unique words of gardening wisdom</p>
+      </div>
+    </div>
+
+    <!-- CTA join -->
+    <div class="cta-garden">
+      <h3><i class="fas fa-hand-sparkles"></i> Become a Bloom Whisperer</h3>
+      <p style="max-width: 600px; margin: 10px auto;">Join thousands of earth tenders who receive seasonal guides, seed discounts, and regenerative tips. Cultivate with us.</p>
+      <a href="#" class="btn">Subscribe to our newsletter →</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4><i class="fas fa-leaf"></i> Qivora Bloom Whisper</h4>
+        <p>Dedicated to organic gardening, permaculture, and the art of growing beauty. Join our global community of earth stewards.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact & Address</h4>
+        <p><i class="fas fa-map-marker-alt"></i> 142 Green Haven Lane, Suite B, Portland, ME 04101, USA</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (207) 555-0127</p>
+        <p><i class="fas fa-envelope"></i> hello@qivorabloomwhisper.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <p>Mon-Fri: 9am - 6pm EST</p>
+        <p>Sat: 10am - 4pm (Garden Workshops)</p>
+        <p>Sun: Closed for nature immersion</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2025 Qivora Bloom Whisper — Cultivating Regenerative Futures. All green wisdom reserved. 🌿</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

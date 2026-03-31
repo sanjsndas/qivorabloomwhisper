@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Qivora Bloom Whisper | Privacy Policy</title>
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: elegant serif + clean sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #F5FCF0;
+      color: #1A3A1A;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4, .logo, .quote-text {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* green theme palette */
+    :root {
+      --deep-forest: #1C4D1C;
+      --sage: #6F8F6A;
+      --moss: #3B5C2E;
+      --cream: #FEF9E6;
+      --light-mint: #E2F0DA;
+      --dark-accent: #2C5E2A;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 30px;
+    }
+
+    /* header */
+    header {
+      background: white;
+      box-shadow: 0 8px 20px rgba(0,32,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(2px);
+      background: rgba(255,255,245,0.96);
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      flex-wrap: wrap;
+    }
+    .logo h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: var(--deep-forest);
+    }
+    .logo span {
+      color: #4A7842;
+      font-weight: 400;
+      font-size: 1rem;
+      display: block;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #1F4F1F;
+      transition: 0.2s;
+    }
+    .nav-links a:hover { color: #A5D6A5; border-bottom: 2px solid #6F8F6A;}
+
+    /* hero inner */
+    .inner-hero {
+      background: linear-gradient(107deg, #DAEACF 0%, #C0DDB2 100%);
+      border-radius: 0 0 48px 48px;
+      padding: 50px 0;
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .inner-hero h2 {
+      font-size: 3rem;
+      color: #1D3E1D;
+    }
+    .inner-hero p {
+      font-size: 1.2rem;
+      color: #2C4B2C;
+      max-width: 700px;
+      margin: 15px auto 0;
+    }
+
+    /* legal card style */
+    .legal-card {
+      background: white;
+      border-radius: 40px;
+      padding: 40px 48px;
+      margin-bottom: 50px;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.05);
+      border: 1px solid #DFF0D6;
+    }
+    .legal-card h2 {
+      font-size: 2rem;
+      color: var(--moss);
+      margin-top: 1.8rem;
+      margin-bottom: 1rem;
+      border-left: 5px solid #5A8F4C;
+      padding-left: 20px;
+    }
+    .legal-card h2:first-of-type {
+      margin-top: 0;
+    }
+    .legal-card h3 {
+      font-size: 1.5rem;
+      margin: 1.5rem 0 0.75rem;
+      color: #2C5E2A;
+    }
+    .legal-card p, .legal-card li {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: #1F3B1A;
+      margin-bottom: 1rem;
+    }
+    .legal-card ul, .legal-card ol {
+      padding-left: 2rem;
+      margin: 1rem 0 1.5rem;
+    }
+    .legal-card hr {
+      margin: 28px 0;
+      border-color: #CBE5C1;
+    }
+    .last-updated {
+      background: #F0F7EB;
+      padding: 12px 20px;
+      border-radius: 40px;
+      display: inline-block;
+      margin-bottom: 20px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    footer {
+      background: #1C3F1A;
+      color: #E2F2DA;
+      padding: 50px 0 30px;
+      margin-top: 40px;
+      border-radius: 40px 40px 0 0;
+    }
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer-col h4 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: #C8E6B5;
+    }
+    .footer-col p, .footer-col i {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 25px;
+      border-top: 1px solid #4E7845;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 800px) {
+      .navbar { flex-direction: column; gap: 20px;}
+      .inner-hero h2 { font-size: 2rem;}
+      .container { padding: 0 20px;}
+      .legal-card { padding: 28px 22px;}
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #2F6B2F;
+      color: white;
+      padding: 10px 28px;
+      border-radius: 60px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s;
+      margin-top: 20px;
+    }
+    .btn-back:hover {
+      background: #1F4F1F;
+      transform: translateY(-2px);
+    }
+    i.fa, i.far, i.fas {
+      margin-right: 4px;
+    }
+    .highlight-box {
+      background: #F4F9EF;
+      padding: 20px 28px;
+      border-radius: 28px;
+      margin: 24px 0;
+      border-left: 6px solid #5A8F4C;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">
+        <h1>🌿 Qivora Bloom Whisper</h1>
+        <span>where gardens speak & nature flourishes</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="inner-hero">
+    <div class="container">
+      <h2><i class="fas fa-shield-leaf"></i> Privacy Policy</h2>
+      <p>Your personal data is like a delicate seedling — we treat it with care, transparency, and respect. Learn how we protect your information.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="legal-card">
+      <div class="last-updated">
+        <i class="fas fa-seedling"></i> Effective Date: March 27, 2025 | Last Updated: March 27, 2025
+      </div>
+      <p>At Qivora Bloom Whisper ("we," "our," or "us"), we honor the trust you place in us when you visit our website, subscribe to our newsletter, purchase digital garden guides, or engage with our content. This Privacy Policy outlines how we collect, use, disclose, and safeguard your information when you interact with our digital ecosystem. We are committed to protecting your privacy and cultivating a safe online environment, rooted in transparency and your rights.</p>
+
+      <h2>1. Information We Collect</h2>
+      <p>We collect information that helps us deliver a better experience, improve our content, and nurture our community. The categories of data we may gather include:</p>
+      <ul>
+        <li><strong>Personal Identifiers:</strong> Name, email address, postal address, phone number, and any similar contact details provided voluntarily when subscribing, registering for workshops, or contacting us.</li>
+        <li><strong>Transaction Data:</strong> Payment information (processed securely via third-party gateways) and purchase history for digital or physical goods.</li>
+        <li><strong>Technical & Usage Data:</strong> IP address, browser type, device information, pages visited, time spent on pages, referral sources, and other analytical data via cookies and similar tracking technologies.</li>
+        <li><strong>Communications & Feedback:</strong> Any content you submit via contact forms, comments, surveys, or email interactions, including gardening stories and inquiries.</li>
+        <li><strong>Workshop & Event Registration:</strong> Details you provide to sign up for online courses, webinars, or in-person garden workshops.</li>
+      </ul>
+
+      <h2>2. How We Use Your Information</h2>
+      <p>We use your data only for legitimate purposes grounded in our mission of regenerative gardening education. Specifically, we process personal information to:</p>
+      <ul>
+        <li>Deliver, personalize, and improve our website, newsletters, and gardening resources.</li>
+        <li>Process transactions and send order confirmations, invoices, and digital products (e-books, planners, course materials).</li>
+        <li>Respond to your inquiries, comments, or support requests with care and timeliness.</li>
+        <li>Send periodic emails about new articles, seasonal gardening tips, workshops, or exclusive offers — only if you have opted in. You may opt out anytime via the “unsubscribe” link.</li>
+        <li>Analyze site performance, audience engagement, and content effectiveness to enrich our library of over 78,000 words of original gardening wisdom.</li>
+        <li>Comply with legal obligations, protect our rights, and prevent fraudulent or unauthorized activities.</li>
+      </ul>
+      <div class="highlight-box">
+        <i class="fas fa-hand-sparkles" style="margin-right: 12px;"></i> <strong>Our promise:</strong> We never sell, rent, or trade your personal data to third parties for marketing purposes. Your trust is the soil in which our community grows.
+      </div>
+
+      <h2>3. Cookies & Similar Technologies</h2>
+      <p>We use cookies, web beacons, and analytics tools (such as Google Analytics) to enhance your browsing experience and understand how our garden of knowledge is explored. Cookies help us remember preferences, analyze trends, and improve usability. You can manage cookie preferences through your browser settings or by visiting our dedicated <a href="cookies.html" style="color:#2F6B2F; text-decoration:underline;">Cookies Policy</a> for granular controls. Essential cookies that enable core functionality cannot be disabled without impacting site performance.</p>
+
+      <h2>4. Third-Party Services & Links</h2>
+      <p>Our Site may contain links to external gardening suppliers, partner organizations, or educational platforms. We are not responsible for the privacy practices or content of those third-party sites. We encourage you to review their policies before sharing any personal information. Additionally, we use trusted third-party vendors to facilitate services such as payment processing (Stripe, PayPal), email marketing (Mailchimp), and webinar hosting (Zoom). These partners are contractually obligated to protect your data and use it only for the intended services.</p>
+
+      <h2>5. Data Retention & Security</h2>
+      <p>We retain personal information only as long as necessary to fulfill the purposes outlined in this policy, unless a longer retention period is required by law. For example, transaction records are kept for up to seven years for tax compliance, while newsletter subscriber data is retained until you unsubscribe. We implement appropriate technical and organizational measures — including encryption, firewalls, and access controls — to safeguard your information. However, no internet transmission is 100% secure; you share data at your own risk. If a data breach occurs that affects your rights, we will notify you and relevant authorities in accordance with legal requirements.</p>
+
+      <h2>6. Your Privacy Rights (Depending on Your Location)</h2>
+      <p>We respect your autonomy over your personal data. Depending on your jurisdiction (such as under the GDPR for EEA residents, CCPA for California residents, or similar laws), you may have the right to:</p>
+      <ul>
+        <li><strong>Access:</strong> Request a copy of the personal data we hold about you.</li>
+        <li><strong>Correction:</strong> Update or correct inaccurate information.</li>
+        <li><strong>Deletion:</strong> Request that we delete your personal information, subject to certain exceptions (e.g., legal obligations).</li>
+        <li><strong>Opt-Out:</strong> Withdraw consent for marketing communications or restrict processing in certain cases.</li>
+        <li><strong>Data Portability:</strong> Receive a machine-readable copy of your data to transfer to another service.</li>
+      </ul>
+      <p>To exercise any of these rights, please contact us using the details in Section 10. We will respond within the timeframes required by applicable law (usually 30 days). We may need to verify your identity before fulfilling your request.</p>
+
+      <h2>7. Children’s Privacy</h2>
+      <p>Our website and content are intended for a general audience focused on gardening education, but we do not knowingly collect personal information from children under 13 years of age without verifiable parental consent. If you believe a child has provided us with personal data without guardian authorization, please contact us, and we will delete such information promptly.</p>
+
+      <h2>8. International Data Transfers</h2>
+      <p>Qivora Bloom Whisper is based in the United States. If you access our Site from outside the U.S., your information may be transferred to, stored, and processed in the U.S. where our servers and central database are located. By using our services, you consent to this transfer. We take steps to ensure adequate safeguards are in place for cross-border data flows.</p>
+
+      <h2>9. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect changes in our practices, technology, legal requirements, or other operational needs. The “Last Updated” date at the top of this page indicates when revisions were made. Continued use of the Site after changes are posted constitutes acceptance of the revised policy. We encourage you to review this page periodically to stay informed about how we protect your information.</p>
+
+      <h2>10. Contact Us – The Stewardship Team</h2>
+      <p>If you have any questions, concerns, or would like to exercise your privacy rights, please reach out to our Data Stewardship Officer. We’re here to help:</p>
+      <p><i class="fas fa-envelope"></i> privacy@qivorabloomwhisper.com<br>
+      <i class="fas fa-map-marker-alt"></i> 142 Green Haven Lane, Suite B, Portland, ME 04101, USA<br>
+      <i class="fas fa-phone-alt"></i> +1 (207) 555-0127 (Mon-Fri 9am–5pm EST)</p>
+      <p>For general gardening inquiries or to share your stories with us: <i class="fas fa-leaf"></i> hello@qivorabloomwhisper.com</p>
+      <hr>
+      <p><i class="fas fa-heart" style="color:#5A8F4C;"></i> <strong>Our stewardship philosophy:</strong> We believe that data privacy is an extension of ecological stewardship. Just as we care for soil biodiversity and plant relationships, we protect your digital footprint with integrity, minimalism, and transparency. Thank you for being part of our conscious garden.</p>
+      
+      <div style="text-align: center; margin-top: 30px;">
+        <a href="index.html" class="btn-back"><i class="fas fa-leaf"></i> Return to Homepage</a>
+      </div>
+    </div>
+    
+    <!-- Additional resources banner aligned with privacy & cookies -->
+    <div style="background: #E6F2DF; border-radius: 40px; padding: 25px; text-align: center; margin-bottom: 40px; display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; align-items: center;">
+      <div>
+        <i class="fas fa-cookie-bite" style="font-size: 2rem; color: #2C6B2F;"></i>
+        <p style="margin-top: 8px;"><a href="cookies.html" style="color:#1F4F1F; font-weight:600; text-decoration:underline;">Manage Cookie Preferences</a></p>
+      </div>
+      <div>
+        <i class="fas fa-gavel" style="font-size: 2rem; color: #2C6B2F;"></i>
+        <p style="margin-top: 8px;"><a href="terms.html" style="color:#1F4F1F; font-weight:600; text-decoration:underline;">Terms of Service</a></p>
+      </div>
+      <div>
+        <i class="fas fa-user-shield" style="font-size: 2rem; color: #2C6B2F;"></i>
+        <p style="margin-top: 8px;"><a href="privacy.html" style="color:#1F4F1F; font-weight:600; text-decoration:underline;">Privacy Policy</a></p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4><i class="fas fa-leaf"></i> Qivora Bloom Whisper</h4>
+        <p>Dedicated to organic gardening, permaculture, and the art of growing beauty. Join our global community of earth stewards.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact & Address</h4>
+        <p><i class="fas fa-map-marker-alt"></i> 142 Green Haven Lane, Suite B, Portland, ME 04101, USA</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (207) 555-0127</p>
+        <p><i class="fas fa-envelope"></i> hello@qivorabloomwhisper.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <p>Mon-Fri: 9am - 6pm EST</p>
+        <p>Sat: 10am - 4pm (Garden Workshops)</p>
+        <p>Sun: Closed for nature immersion</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2025 Qivora Bloom Whisper — Cultivating Regenerative Futures. All green wisdom reserved. 🌿</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
